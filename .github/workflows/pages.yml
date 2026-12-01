@@ -68,7 +68,7 @@ jobs:
           ' "$V"
           # 禁止把口令、token 之类打进产物
           ! grep -rEi 'aed6e04e|admin1234567|access_token=' _site/
-      - uses: actions/configure-pages@v5
+      - uses: actions/configure-pages@v6
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _site/
